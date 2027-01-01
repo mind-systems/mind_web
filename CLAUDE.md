@@ -60,6 +60,6 @@ JWT stored in `localStorage` under `mind_auth_token`. All API requests include `
 
 ## AI Context
 
-`.ai-factory/ROADMAP.md` — phased implementation roadmap
+`.ai-factory/roadmaps/trickster77777.md` — phased implementation roadmap
 `.ai-factory/ARCHITECTURE.md` — architecture pattern, dependency rules, code examples
 `docs/observability.md` — OTLP log destination modes, VITE_ prefix requirement, dev proxy

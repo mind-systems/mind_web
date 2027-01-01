@@ -1,3 +1,5 @@
+> Owner: 1726387+mNizhurin@users.noreply.github.com
+
 # Mind Web — Roadmap
 
 ## Phase 1 — Project Bootstrap
